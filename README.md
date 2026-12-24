@@ -1,4 +1,4 @@
-# Mehdi Hajizadeh
+# Mehdi Hajizadh
 
 I'm an **AI & Software Developer** at **[Mirka Agency](https://github.com/Mirka-Agency)** and a Computer Engineering student in Iran. I design and build **AI, computer vision & speech/voice AI systems** (YOLO26, ByteTrack, pose estimation, Faster-Whisper, Piper TTS, local LLMs/Ollama), alongside **cross-platform desktop software (Windows & Linux)** with Rust & Tauri v2 and **web applications** with ASP.NET Core, React, and PostgreSQL.
 
