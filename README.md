@@ -1,6 +1,6 @@
-# Mehdi Hajizadh
+# Mahdi Hajizadh
 
-I'm an **AI & Software Developer** at **[Mirka Agency](https://github.com/Mirka-Agency)** and a Computer Engineering student in Iran. I design and build **AI, computer vision & speech/voice AI systems** (YOLO26, ByteTrack, pose estimation, Faster-Whisper, Piper TTS, local LLMs/Ollama), alongside **cross-platform desktop software (Windows & Linux)** with Rust & Tauri v2 and **web applications** with ASP.NET Core, React, and PostgreSQL.
+I'm an **AI & Software Developer** at **[Mirka Agency](https://github.com/Mirka-Agency)** and a Computer Engineering student in Iran. I design and build **AI, computer vision & speech/voice AI systems** (YOLO26, ByteTrack, pose estimation, Faster-Whisper, Piper TTS, local LLMs/Ollama, MCP), alongside **native desktop & systems software (Windows & Linux)** in Rust, Tauri v2, and C17/x86-64 NASM/SDL3, and **web applications** with ASP.NET Core, React, and PostgreSQL.
 
 At Mirka Agency, I contribute to **Mirka CMS** and production websites including **Nova Clinic, Datis, and Teta**, focusing on software and AI solutions, page performance, Product JSON-LD structured data, and Content Security Policy (CSP) reviews.
 
@@ -8,7 +8,8 @@ At Mirka Agency, I contribute to **Mirka CMS** and production websites including
 
 | Project | Stack | What I built |
 | --- | --- | --- |
-| [Mana](https://github.com/mahdi-hajizadh/MANA) | Rust, Tauri v2, React, Python, Faster-Whisper, Piper TTS, Ollama | Cross-platform Persian AI voice assistant (Windows & Linux) with a liquid-glass RTL overlay, native Rust file indexer, JSON-RPC AI sidecar, offline Piper TTS, Ollama/OpenAI-compatible LLMs, and automated CI/installers. |
+| [Mana](https://github.com/mahdi-hajizadh/MANA) | Rust, Tauri v2, React, Python, Faster-Whisper, Piper TTS, Ollama, MCP | Cross-platform Persian AI voice & desktop agent (Windows & Linux) with a liquid-glass RTL overlay & Visual Guide, live audio barge-in, OS kill switch & Mouse Override, hybrid screen vision & multi-step GUI workflows, MCP client, native Rust file indexer, offline Piper TTS, and automated CI/installers. |
+| [Linux Terminal Emulator](https://github.com/mahdi-hajizadh/terminal) | C17, x86-64 NASM, SDL3, HarfBuzz, FriBidi, CMake | Standalone native Linux x86-64 graphical terminal emulator (`v0.8.0`) with 120Hz smooth cursor/scroll physics, integrated borderless titlebar, SSE2 NASM scanner, 2048×2048 GPU glyph atlas, Kitty Graphics/Keyboard protocols, Persian/Arabic BiDi, zero-config shell & modern CLI toolkit integration, 12 CTest suites (ASan/UBSan), libFuzzer, and embeddable `libterminal.so`. |
 | [YOLO Video Object Tracker](https://github.com/mahdi-hajizadh/YOLO-Video-Object-Tracker) | Python, Streamlit, Ultralytics YOLO26, ByteTrack, pytest | Real-time single-pass video object tracking and unique counting with MP4/MOV/AVI upload, class filtering, live preview, per-class stats, downloadable reports, and CI tests. |
 | [System Task Manager](https://github.com/mahdi-hajizadh/task-manager) | Rust, Tauri v2, React, TypeScript, GNOME | Linux-native task manager, multi-GPU hardware monitor (`sysfs`/`procfs`, `nvidia-smi`), fan control center, and GNOME Shell top-bar extension with `.deb` releases. |
 | [YOLO Image Segmentation](https://github.com/mahdi-hajizadh/YOLO-Image-Segmentation) | Python, Streamlit, Ultralytics YOLO26, Pillow, pytest | Interactive segmentation, Color Pop, white/transparent RGBA background removal, pixel coverage analytics, SHA-256 session caching, and EXIF-safe validation. |
@@ -20,10 +21,10 @@ At Mirka Agency, I contribute to **Mirka CMS** and production websites including
 
 ## Core Stack
 
-- **AI Design & Engineering:** AI System Design, Computer Vision (YOLO Detection, Segmentation, Pose & ByteTrack), Voice & Speech AI (Faster-Whisper, Piper TTS, ONNX), Local LLMs & Ollama, AI Automation & Workflows, Python, NumPy, Pillow, Streamlit
-- **Systems & Desktop:** Rust, Tauri v2, Cross-platform Desktop (Windows Win32 & Linux `sysfs`/`procfs`/D-Bus/PipeWire, GNOME Shell extensions), Python (Tkinter, ttkbootstrap)
+- **AI Design & Engineering:** AI System Design, Computer Vision (YOLO Detection, Segmentation, Pose & ByteTrack), Voice & Speech AI (Faster-Whisper, Piper TTS, ONNX), Local LLMs & Ollama, Hybrid Screen Vision & MCP Client, AI Automation & Workflows, Python, NumPy, Pillow, Streamlit
+- **Systems & Desktop:** Rust, C17 & x86-64 Assembly (NASM), Tauri v2, SDL3 / HarfBuzz / FriBidi, Cross-platform Desktop (Windows Win32 & Linux `sysfs`/`procfs`/POSIX PTY/D-Bus/PipeWire, GNOME Shell extensions), Python (Tkinter, ttkbootstrap)
 - **Web & Backend:** ASP.NET Core (.NET), C#, EF Core, PostgreSQL, React, TypeScript, Vite, Tailwind CSS, REST APIs, JWT
-- **Engineering:** Git, GitHub Actions CI/CD, Automated Testing (`pytest`, `cargo test`/`clippy`), Packaging (`.deb`, `.AppImage`, `.msi`/`.exe`, PyInstaller), CSP & Product JSON-LD
+- **Engineering:** Git, GitHub Actions CI/CD, Automated Testing (`pytest`, `cargo test`/`clippy`, `CTest`/ASan/UBSan/libFuzzer), Packaging (`.deb`, `.AppImage`, `.msi`/`.exe`, PyInstaller), CSP & Product JSON-LD
 
 ## Contact
 
